@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff9ed;
+  --foreground: #2d2014;
+  --gyul: #f58a1f;
+  --gyul-dark: #c25b0b;
+  --leaf: #3f8f50;
+  --cream: #fff4d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(245, 138, 31, 0.16), transparent 32rem),
+    linear-gradient(180deg, #fff9ed 0%, #fffdf8 56%, #f4fff1 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 3px rgba(245, 138, 31, 0.35);
+}
